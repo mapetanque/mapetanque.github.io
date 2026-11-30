@@ -48,7 +48,7 @@
           "Juprelle": 3,
           "Faymonville": 1,
           "Theux": 6,
-          "Clavier": 1,
+          "Pair": 1,
           "Verlaine": 1,
           "Crisnée": 5,
           "Flémalle": 3,
@@ -242,7 +242,7 @@
     "communes": {}
   },
   "flandre": {
-    "total": 1234,
+    "total": 1233,
     "provinces": {
       "brabant_flamand": {
         "total": 221,
@@ -371,11 +371,11 @@
         }
       },
       "flandre_orientale": {
-        "total": 302,
+        "total": 301,
         "communes": {
           "Dendermonde": 5,
           "Wetteren": 3,
-          "Gent": 102,
+          "Gent": 101,
           "Eeklo": 3,
           "Hamme": 4,
           "Sint-Martens-Latem": 5,
