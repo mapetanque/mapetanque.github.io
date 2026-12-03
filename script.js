@@ -6611,8 +6611,8 @@ function calculerTerrainsAvecPhoto() {
 // Pose les chiffres dans le pied de page construit par construirePied(). Les « … » d'attente y
 // restent tant qu'un chargement n'a pas abouti ; la ligne de date reste masquée sans date.
 function mettreAJourStats() {
-    // Autres emplacements du nombre de terrains (titre de la section « respiration » de
-    // l'accueil) : leur chiffre écrit dans le HTML sert de repli jusqu'au chargement.
+    // Autres emplacements du nombre de terrains (page « À propos ») : leur chiffre écrit dans
+    // le HTML sert de repli jusqu'au chargement.
     if (terrainsCount !== null) {
         document.querySelectorAll('.nb-terrains-dynamique').forEach(function (el) {
             el.textContent = formaterNombre(terrainsCount);

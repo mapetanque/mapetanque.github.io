@@ -1,8 +1,8 @@
 /* =====================================================================================
    Accueil — bande « Aidez-nous à compléter la carte ! » (#contribuer)
-   Fichier ADDITIF, comme style-accueil-respiration.css. Maquette validée le 17/10/2026 :
-   maquettes/contribuer-accueil/index.html. Elle prend la place de la bande « respiration »
-   une visite sur deux (script dans index.html, juste après la section).
+   Fichier ADDITIF : style.css n'est pas modifié. Maquette validée le 17/10/2026 :
+   maquettes/contribuer-accueil/index.html. Seule bande grise sous le carrousel depuis le
+   03/12/2026 (la bande « respiration », « Trouver où jouer », qui alternait avec elle, est retirée).
    À gauche : accroche, nombre de terrains sans photo, jauge, bouton « près de moi » et ses
    résultats. À droite : trois cartes « action → points » et le badge Cartographe (invitation à
    créer un compte, ou niveau du compte connecté). Script : /accueil-contribuer.js.
