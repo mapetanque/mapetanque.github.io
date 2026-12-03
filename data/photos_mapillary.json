@@ -6962,6 +6962,19 @@
       "credit_url": "https://www.mapillary.com/map/im/1120152620754947"
     }
   ],
+  "way/1322598627": [
+    {
+      "mapillary_id": "3312292915625461",
+      "credit_url": "https://www.mapillary.com/app/?pKey=3312292915625461&focus=photo&x=0.5340391658311154&y=0.6119397012072909&zoom=0.55",
+      "miniature_locale": "/images/mapillary-360/3312292915625461-20261203140217.webp"
+    }
+  ],
+  "way/1544794185": [
+    {
+      "mapillary_id": "2623352571409557",
+      "credit_url": "https://www.mapillary.com/map/im/2623352571409557"
+    }
+  ],
   "node/14273172910": [
     {
       "id_local": "visiteur-915",
