@@ -1,7 +1,7 @@
 // ===================== Accueil : bande « Aidez-nous à compléter la carte ! » =====================
 // Section #contribuer des quatre index.html (styles : /style-accueil-contribuer.css). Maquette
-// validée le 17/10/2026 : maquettes/contribuer-accueil/index.html. Elle prend la place de la
-// bande « respiration » une visite sur deux (petit script dans index.html, juste après elle).
+// validée le 17/10/2026 : maquettes/contribuer-accueil/index.html. Seule sous le carrousel depuis
+// le 03/12/2026 (la bande « respiration », « Trouver où jouer », qui alternait avec elle, est retirée).
 //   - Le nombre de terrains sans photo et la jauge sont posés par mettreAJourStats (script.js).
 //   - « Terrains sans photo près de moi » : les trois plus proches de la position du visiteur
 //     (Bruxelles si elle n'est pas disponible), avec un lien vers la carte filtrée.

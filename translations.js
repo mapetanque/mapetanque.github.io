@@ -43,17 +43,9 @@ const translations = {
         stats_search_commune_placeholder: "Rechercher une commune…",
         // Carrousel "Les plus beaux terrains" (voir /beaux-terrains.js). Le titre affiché
         // dépend de la région détectée (page d'accueil) ou imposée (pages région).
-        // Section « respiration » de l'accueil (sous le carrousel). Le nombre de terrains est écrit devant respiration_titre.
-        respiration_accroche: "Où irez-vous jouer ?",
-        respiration_titre: "terrains publics à travers toute la Belgique",
-        respiration_texte: "En ville, au bord de l’eau ou en pleine nature, à l’abri de la pluie ou éclairé le soir : trouvez le terrain qui accueillera vos plus belles parties.",
-        respiration_explorer: "Découvrir la carte",
+        // « Autour de moi » (menu, script.js) : nom hérité de l'ancienne bande « respiration » de l'accueil.
         respiration_autour: "Autour de moi",
-        // Onglets de la zone « carte » de l'accueil (voir /accueil-onglets.js).
-        zone_carte_onglets: "Deux façons d'utiliser la carte",
-        zone_carte_onglet_jouer: "Trouver où jouer",
-        zone_carte_onglet_contribuer: "Compléter la carte",
-        // Zone « compte » de l'accueil, sous la zone carte (voir /accueil-compte.js). Les écrans du
+        // Zone « compte » de l'accueil, sous la bande « contribuer » (voir /accueil-compte.js). Les écrans du
         // téléphone reprennent aussi des clés de Mes parties, Mon compte et du compteur.
         compte_accueil_accroche: "Ne perdez plus le fil !",
         compte_accueil_titre: "Un compte pour ne plus rien manquer",
@@ -1110,16 +1102,8 @@ const translations = {
 
         stats_terrains_unit: "terreinen",
         stats_search_commune_placeholder: "Gemeente zoeken…",
-        // Section « respiration » de l'accueil (sous le carrousel). Le nombre de terrains est écrit devant respiration_titre.
-        respiration_accroche: "Waar ga je spelen?",
-        respiration_titre: "openbare terreinen in heel België",
-        respiration_texte: "Aan het water, in het centrum of midden in de natuur, overdekt of 's avonds verlicht: vind het terrein voor je mooiste partijen.",
-        respiration_explorer: "Ontdek de kaart",
+        // « Autour de moi » (menu, script.js) : nom hérité de l'ancienne bande « respiration » de l'accueil.
         respiration_autour: "In mijn buurt",
-        // Onglets de la zone « carte » de l'accueil (voir /accueil-onglets.js).
-        zone_carte_onglets: "Twee manieren om de kaart te gebruiken",
-        zone_carte_onglet_jouer: "Speelplek vinden",
-        zone_carte_onglet_contribuer: "Kaart aanvullen",
         compte_accueil_accroche: "Hier raak je de draad niet kwijt!",
         compte_accueil_titre: "Een account om niets meer te missen",
         compte_accueil_parties_titre: "Uw partijen, bewaard",
@@ -2176,16 +2160,8 @@ const translations = {
 
         stats_terrains_unit: "Plätze",
         stats_search_commune_placeholder: "Gemeinde suchen…",
-        // Section « respiration » de l'accueil (sous le carrousel). Le nombre de terrains est écrit devant respiration_titre.
-        respiration_accroche: "Wo werden Sie spielen?",
-        respiration_titre: "öffentliche Plätze in ganz Belgien",
-        respiration_texte: "Am Wasser, im Stadtzentrum oder mitten in der Natur, überdacht oder abends beleuchtet: Finden Sie den Platz für Ihre schönsten Partien.",
-        respiration_explorer: "Karte entdecken",
+        // « Autour de moi » (menu, script.js) : nom hérité de l'ancienne bande « respiration » de l'accueil.
         respiration_autour: "In meiner Nähe",
-        // Onglets de la zone « carte » de l'accueil (voir /accueil-onglets.js).
-        zone_carte_onglets: "Zwei Wege, die Karte zu nutzen",
-        zone_carte_onglet_jouer: "Spielort finden",
-        zone_carte_onglet_contribuer: "Karte ergänzen",
         compte_accueil_accroche: "Hier behalten Sie den Überblick!",
         compte_accueil_titre: "Ein Konto, damit Ihnen nichts mehr entgeht",
         compte_accueil_parties_titre: "Ihre Partien, gespeichert",
@@ -3242,16 +3218,8 @@ const translations = {
 
         stats_terrains_unit: "courts",
         stats_search_commune_placeholder: "Search for a municipality…",
-        // Section « respiration » de l'accueil (sous le carrousel). Le nombre de terrains est écrit devant respiration_titre.
-        respiration_accroche: "Where will you play next?",
-        respiration_titre: "public courts all across Belgium",
-        respiration_texte: "By the water, in town or out in nature, sheltered from the rain or lit in the evening: find the court for your best games yet.",
-        respiration_explorer: "Discover the map",
+        // « Autour de moi » (menu, script.js) : nom hérité de l'ancienne bande « respiration » de l'accueil.
         respiration_autour: "Near me",
-        // Onglets de la zone « carte » de l'accueil (voir /accueil-onglets.js).
-        zone_carte_onglets: "Two ways to use the map",
-        zone_carte_onglet_jouer: "Find where to play",
-        zone_carte_onglet_contribuer: "Complete the map",
         compte_accueil_accroche: "We keep track for you!",
         compte_accueil_titre: "An account so you never miss a thing",
         compte_accueil_parties_titre: "Your games, saved",

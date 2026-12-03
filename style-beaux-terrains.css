@@ -209,7 +209,7 @@
 
 /* ---- Fond de section (page d'accueil uniquement) ----
    Blanc : l'accueil alterne blanc et gris (#f7f9f6) sous la bannière — carrousel blanc,
-   section « respiration » grise (style-accueil-respiration.css), régions et provinces blanches,
+   bande « contribuer » grise (style-accueil-contribuer.css), régions et provinces blanches,
    « Les communes les mieux équipées » grise. */
 .beaux-terrains-accueil {
     background-color: #fff;
