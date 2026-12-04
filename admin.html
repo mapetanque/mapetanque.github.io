@@ -384,6 +384,11 @@
     .graphique svg { width: 100%; height: auto; display: block; }
     .graphique .zone-barre { cursor: pointer; }
     .graphique .barre.active { fill: #c77a1a; }
+    /* Graphique des visites : glisser au doigt (horizontalement) et pincer, gérés par la page ;
+       le défilement vertical de la page reste au navigateur. */
+    .zone-courbe { touch-action: pan-y; cursor: grab; user-select: none; -webkit-user-select: none;
+                   -webkit-tap-highlight-color: transparent; }
+    .zone-courbe.saisi { cursor: grabbing; }
     .graphique-info { min-height: 22px; margin-top: 8px; font-size: 14px; color: var(--doux); }
     .graphique-info.rempli { color: var(--encre); font-weight: 600; }
     .note-bas { font-size: 13px; color: var(--doux); }
@@ -686,12 +691,16 @@
             <span><span class="pastille" style="background:#3d7d2a"></span>Chiffre précis</span>
             <span><span class="pastille" style="background:#b7cfab"></span>Estimation Cloudflare (avant le 19/09/2026)</span>
         </div>
-        <div class="graphique" id="visitesGraphique"></div>
+        <div class="graphique" id="visitesGraphique">
+            <div class="zone-courbe" id="visitesZone"></div>
+            <div class="graphique-info"></div>
+        </div>
     </div>
     <div class="panneau bloc" id="visitesDetails" hidden>
         <div class="bloc-tete">
             <div><h2>D'où viennent les visiteurs</h2><div class="bloc-sous-titre">pays, langue, provenance et appareil</div></div>
             <div class="segment" role="group" aria-label="Période des détails" id="detailsSegment">
+                <button type="button" data-periode="7j" aria-pressed="false">7 derniers jours</button>
                 <button type="button" data-periode="30j" aria-pressed="true">30 derniers jours</button>
                 <button type="button" data-periode="tout" aria-pressed="false">Depuis le début</button>
             </div>
@@ -707,10 +716,6 @@
             </div>
         </div>
         <div><h2 style="font-size:16px; margin-bottom:10px">Pages les plus lues</h2><div class="barres-h" id="detailPages"></div></div>
-    </div>
-    <div class="panneau bloc" id="visitesAdresses" hidden>
-        <div><h2>Par adresse</h2><div class="bloc-sous-titre">depuis le début de la collecte</div></div>
-        <div class="barres-h" id="visitesHotes"></div>
     </div>
     <div class="note-bas" id="visitesNote" hidden>Cloudflare compte des visites et des pages vues, sans cookie : il ne distingue pas les visiteurs uniques. Avant le 19/09/2026, il ne conserve que des chiffres estimés (multiples de 10).</div>
 </section>
@@ -3229,11 +3234,16 @@ function variation(actuel, avant) {
 
 // Barres verticales en SVG. Chaque barre : { libelle, valeur, estime, infobulle }.
 // Une barre « estimée » est plus claire, et la légende le dit en toutes lettres.
+// options : titre, pasLibelle (un libellé toutes les n barres), decalage (rang de la première
+// barre dans toute la série : les libellés restent sur les mêmes barres quand on fait défiler),
+// sansInfo (la ligne de détail est déjà dans la page, hors du SVG redessiné).
+const BARRES_L = 900, BARRES_G = 44, BARRES_D = 6;   // largeur, marge gauche (axe), marge droite
 function barresVerticales(barres, options) {
-    const L = 900, H = 240, G = 44, B = 26, HAUT = 10;
-    const zoneL = L - G - 6, zoneH = H - B - HAUT;
+    const L = BARRES_L, H = 240, G = BARRES_G, B = 26, HAUT = 10;
+    const zoneL = L - G - BARRES_D, zoneH = H - B - HAUT;
     const max = Math.max(1, ...barres.map(b => b.valeur));
     const pas = options && options.pasLibelle || 1;
+    const decalage = options && options.decalage || 0;
     const largeur = zoneL / Math.max(1, barres.length);
     let svg = `<svg viewBox="0 0 ${L} ${H}" role="img" aria-label="${echapper(options && options.titre || "Graphique")}">`;
     for (let k = 0; k <= 4; k++) {
@@ -3248,11 +3258,11 @@ function barresVerticales(barres, options) {
         // Zone cliquable invisible sur toute la hauteur de la colonne : une barre fine ou
         // basse reste facile à toucher au doigt.
         svg += `<rect class="zone-barre" data-i="${i}" data-info="${echapper(b.infobulle || (b.libelle + " : " + nombre(b.valeur)))}" x="${(G + i * largeur).toFixed(1)}" y="${HAUT}" width="${largeur.toFixed(1)}" height="${zoneH}" fill="transparent"/>`;
-        if (i % pas === 0) {
+        if ((i + decalage) % pas === 0) {
             svg += `<text x="${(G + i * largeur + largeur / 2).toFixed(1)}" y="${H - 8}" font-size="12" text-anchor="middle" fill="#5b625b">${echapper(b.libelle)}</text>`;
         }
     });
-    return svg + `</svg><div class="graphique-info">${INVITE_GRAPHIQUE}</div>`;
+    return svg + "</svg>" + (options && options.sansInfo ? "" : `<div class="graphique-info">${INVITE_GRAPHIQUE}</div>`);
 }
 
 // Détail d'une barre au clic (et au toucher), plutôt qu'au survol. Un seul écouteur pour
@@ -3775,71 +3785,198 @@ function afficherVisites() {
     dessinerCourbeVisites();
     dessinerDetails();
 
-    document.getElementById("visitesHotes").innerHTML = barresHorizontales(
-        // Les aperçus Cloudflare Pages (tests des branches) ne sont pas des visites : écartés ici
-        // comme dans le reste de l'onglet (le Worker les retire des totaux et des détails).
-        STATS_VISITES.hotes.filter(h => !/(^|\.)pages\.dev$/.test(h.hote)).map(h => ({
-            libelle: h.hote === "mapetanque-be.translate.goog" ? "via Google Traduction" : h.hote,
-            valeur: Number(h.visites)
-        })));
-
     document.getElementById("visitesAttente").hidden = true;
-    montrer("visitesKpis", "visitesCourbe", "visitesDetails", "visitesAdresses", "visitesNote");
+    montrer("visitesKpis", "visitesCourbe", "visitesDetails", "visitesNote");
 }
+
+// Graphique des visites : toute la série de la période est calculée (depuis le premier jour de
+// données), et seule une fenêtre est dessinée, d'abord les dernières barres. Au doigt : glisser
+// vers la droite pour remonter le temps, pincer à deux doigts pour changer l'échelle. À la
+// souris : glisser, molette horizontale, Ctrl + molette (ou pincement du pavé tactile) pour
+// zoomer. Un nouveau clic sur Jour, Semaine… revient aux dernières barres.
+const MOIS_COURTS = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."];
+const COURBE = { barres: [], nb: 0, fin: 0, min: 1, libelles: 7, unite: "" };
+
+function dateFr(jour) { return jour.split("-").reverse().join("/"); }
 
 function dessinerCourbeVisites() {
     const parJour = {};
-    STATS_VISITES.jours.forEach(j => { parJour[j.jour] = Number(j.visites); });
+    STATS_VISITES.jours.forEach(j => { parJour[j.jour] = j; });
+    const visitesDu = jour => parJour[jour] ? Number(parJour[jour].visites) : 0;
     const hier = hierIso();
-    let barres = [], titre = "", pas = 1;
+    const premier = STATS_VISITES.jours.length ? STATS_VISITES.jours[0].jour : hier;
+    let barres = [], nb, min, libelles;
 
     if (PERIODE_VISITES === "jour") {
-        barres = serieJours(30).map(j => ({
-            libelle: j.jour.slice(8, 10) + "/" + j.jour.slice(5, 7),
-            valeur: j.visites,
-            estime: j.jour < DEBUT_VISITES_PRECISES,
-            infobulle: j.jour.split("-").reverse().join("/") + " : " + j.visites + " visite(s), " + j.pages_vues + " page(s) vue(s)"
-        }));
-        titre = "30 derniers jours"; pas = 5;
-    } else if (PERIODE_VISITES === "semaine") {
-        let lundi = lundiDe(hier);
-        for (let i = 0; i < 26; i++) {
-            let total = 0;
-            for (let k = 0; k < 7; k++) total += parJour[decalerJour(lundi, k)] || 0;
-            barres.unshift({ libelle: lundi.slice(8, 10) + "/" + lundi.slice(5, 7), valeur: total,
-                             estime: lundi < DEBUT_VISITES_PRECISES,
-                             infobulle: "Semaine du " + lundi.split("-").reverse().join("/") + " : " + total + " visite(s)" });
-            lundi = decalerJour(lundi, -7);
+        // Au moins 30 jours, même au début de la collecte.
+        let jour = premier < decalerJour(hier, -29) ? premier : decalerJour(hier, -29);
+        for (; jour <= hier; jour = decalerJour(jour, 1)) {
+            const j = parJour[jour] || { visites: 0, pages_vues: 0 };
+            barres.push({ libelle: jour.slice(8, 10) + "/" + jour.slice(5, 7), valeur: Number(j.visites),
+                          estime: jour < DEBUT_VISITES_PRECISES, debut: jour, fin: jour,
+                          infobulle: dateFr(jour) + " : " + j.visites + " visite(s), " + j.pages_vues + " page(s) vue(s)" });
         }
-        titre = "26 dernières semaines (lundi de chaque semaine)"; pas = 3;
+        nb = 30; min = 7; libelles = 7; COURBE.unite = "jours";
+    } else if (PERIODE_VISITES === "semaine") {
+        const dernier = lundiDe(hier);
+        let lundi = lundiDe(premier) < decalerJour(dernier, -7 * 25) ? lundiDe(premier) : decalerJour(dernier, -7 * 25);
+        for (; lundi <= dernier; lundi = decalerJour(lundi, 7)) {
+            let total = 0;
+            for (let k = 0; k < 7; k++) total += visitesDu(decalerJour(lundi, k));
+            barres.push({ libelle: lundi.slice(8, 10) + "/" + lundi.slice(5, 7), valeur: total,
+                          estime: lundi < DEBUT_VISITES_PRECISES, debut: lundi, fin: lundi < decalerJour(hier, -6) ? decalerJour(lundi, 6) : hier,
+                          infobulle: "Semaine du " + dateFr(lundi) + " : " + total + " visite(s)" });
+        }
+        nb = 26; min = 4; libelles = 9; COURBE.unite = "semaines";
     } else if (PERIODE_VISITES === "mois") {
-        const MOIS = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."];
         const d = new Date(hier + "T00:00:00Z");
-        for (let i = 11; i >= 0; i--) {
+        const p = new Date(premier + "T00:00:00Z");
+        const ecart = (d.getUTCFullYear() - p.getUTCFullYear()) * 12 + d.getUTCMonth() - p.getUTCMonth();
+        for (let i = Math.max(11, ecart); i >= 0; i--) {
             const m = new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth() - i, 1));
             const cle = m.toISOString().slice(0, 7);
-            const total = Object.keys(parJour).filter(j => j.startsWith(cle)).reduce((s, j) => s + parJour[j], 0);
-            barres.push({ libelle: MOIS[m.getUTCMonth()], valeur: total,
-                          estime: cle < DEBUT_VISITES_PRECISES.slice(0, 7) || cle === DEBUT_VISITES_PRECISES.slice(0, 7),
-                          infobulle: MOIS[m.getUTCMonth()] + " " + m.getUTCFullYear() + " : " + total + " visite(s)" });
+            const total = Object.keys(parJour).filter(j => j.startsWith(cle)).reduce((s, j) => s + visitesDu(j), 0);
+            barres.push({ libelle: MOIS_COURTS[m.getUTCMonth()], valeur: total,
+                          estime: cle <= DEBUT_VISITES_PRECISES.slice(0, 7),
+                          debut: MOIS_COURTS[m.getUTCMonth()] + " " + m.getUTCFullYear(),
+                          fin: MOIS_COURTS[m.getUTCMonth()] + " " + m.getUTCFullYear(),
+                          infobulle: MOIS_COURTS[m.getUTCMonth()] + " " + m.getUTCFullYear() + " : " + total + " visite(s)" });
         }
-        titre = "12 derniers mois (un mois clair contient des jours estimés)";
+        nb = 12; min = 3; libelles = 12; COURBE.unite = "mois";
     } else {
         const annees = {};
-        Object.keys(parJour).forEach(j => { annees[j.slice(0, 4)] = (annees[j.slice(0, 4)] || 0) + parJour[j]; });
-        barres = Object.keys(annees).sort().map(a => ({ libelle: a, valeur: annees[a],
+        Object.keys(parJour).forEach(j => { annees[j.slice(0, 4)] = (annees[j.slice(0, 4)] || 0) + visitesDu(j); });
+        barres = Object.keys(annees).sort().map(a => ({ libelle: a, valeur: annees[a], debut: a, fin: a,
                                                         estime: a <= DEBUT_VISITES_PRECISES.slice(0, 4) }));
-        titre = "par année (la première contient des jours estimés)";
+        nb = barres.length; min = 1; libelles = 99; COURBE.unite = "années";
     }
 
-    document.getElementById("visitesPeriode").textContent = titre;
-    document.getElementById("visitesGraphique").innerHTML = barres.length
-        ? barresVerticales(barres, { pasLibelle: pas, titre: "Visites, " + titre })
-        : `<div class="vide-bloc">Pas encore de données.</div>`;
+    COURBE.barres = barres;
+    COURBE.min = Math.min(min, barres.length);
+    COURBE.nb = Math.min(nb, barres.length);
+    COURBE.fin = barres.length;
+    COURBE.libelles = libelles;
+    rendreCourbe();
 }
 
+// Redessine la fenêtre [fin - nb, fin[ de la série. Appelé à chaque pas d'un geste.
+function rendreCourbe() {
+    const c = COURBE;
+    const zone = document.getElementById("visitesZone");
+    const info = document.querySelector("#visitesGraphique .graphique-info");
+    info.textContent = INVITE_GRAPHIQUE;
+    info.classList.remove("rempli");
+    if (!c.barres.length) {
+        zone.innerHTML = `<div class="vide-bloc">Pas encore de données.</div>`;
+        document.getElementById("visitesPeriode").textContent = "";
+        return;
+    }
+    const debut = c.fin - c.nb;
+    const visibles = c.barres.slice(debut, c.fin);
+    const premiere = visibles[0], derniere = visibles[visibles.length - 1];
+    const etendue = premiere.debut === derniere.fin ? premiere.debut
+                  : "du " + (/^\d{4}-/.test(premiere.debut) ? dateFr(premiere.debut) : premiere.debut)
+                  + " au " + (/^\d{4}-/.test(derniere.fin) ? dateFr(derniere.fin) : derniere.fin);
+    const aide = c.barres.length > c.min ? " · glisse pour remonter le temps, pince pour zoomer" : "";
+    document.getElementById("visitesPeriode").textContent = c.nb + " " + c.unite + ", " + etendue + aide;
+    zone.innerHTML = barresVerticales(visibles, {
+        pasLibelle: Math.max(1, Math.ceil(c.nb / c.libelles)), decalage: debut, sansInfo: true,
+        titre: "Visites, " + etendue
+    });
+}
+
+// Place la fenêtre (nb barres finissant à fin) dans les limites de la série ; redessine si elle a changé.
+function placerCourbe(fin, nb) {
+    const c = COURBE;
+    nb = Math.max(c.min, Math.min(c.barres.length, Math.round(nb)));
+    fin = Math.max(nb, Math.min(c.barres.length, Math.round(fin)));
+    if (fin === c.fin && nb === c.nb) return false;
+    c.fin = fin; c.nb = nb;
+    rendreCourbe();
+    return true;
+}
+
+// Gestes sur le graphique des visites (Pointer Events : doigt, stylet et souris).
+(function brancherGestesCourbe() {
+    const zone = document.getElementById("visitesZone");
+    const pointeurs = new Map();   // pointerId -> clientX
+    let geste = null, aBouge = false, molette = 0;
+
+    // Zone des barres en pixels écran (le SVG s'étire sur toute la largeur).
+    function trace() {
+        const r = zone.getBoundingClientRect();
+        return { gauche: r.left + r.width * BARRES_G / BARRES_L,
+                 largeur: r.width * (BARRES_L - BARRES_G - BARRES_D) / BARRES_L };
+    }
+    // Point de départ du geste, repris à chaque doigt posé ou levé.
+    function debuter() {
+        const xs = Array.from(pointeurs.values());
+        geste = { fin: COURBE.fin, nb: COURBE.nb, x: xs.reduce((s, x) => s + x, 0) / xs.length,
+                  ecart: xs.length > 1 ? Math.abs(xs[0] - xs[1]) : 0 };
+    }
+    zone.addEventListener("pointerdown", e => {
+        if (e.pointerType === "mouse" && e.button !== 0) return;
+        if (!pointeurs.size) aBouge = false;
+        pointeurs.set(e.pointerId, e.clientX);
+        try { zone.setPointerCapture(e.pointerId); } catch (err) { /* sans importance */ }
+        zone.classList.add("saisi");
+        debuter();
+    });
+    zone.addEventListener("pointermove", e => {
+        if (!pointeurs.has(e.pointerId) || !geste) return;
+        pointeurs.set(e.pointerId, e.clientX);
+        const xs = Array.from(pointeurs.values());
+        const x = xs.reduce((s, v) => s + v, 0) / xs.length;
+        const t = trace();
+        if (!t.largeur) return;
+        if (xs.length > 1 && geste.ecart > 10) {
+            // Pincer : la barre sous le milieu des doigts y reste pendant le zoom.
+            const ecart = Math.max(10, Math.abs(xs[0] - xs[1]));
+            const nb = Math.max(COURBE.min, Math.min(COURBE.barres.length, geste.nb * geste.ecart / ecart));
+            const ancre = geste.fin - geste.nb + (geste.x - t.gauche) / t.largeur * geste.nb;
+            const debut = ancre - (x - t.gauche) / t.largeur * nb;
+            if (placerCourbe(debut + nb, nb)) aBouge = true;
+        } else if (xs.length === 1) {
+            // Glisser : le doigt vers la droite ramène les barres plus anciennes.
+            const dx = x - geste.x;
+            if (Math.abs(dx) > 6) aBouge = true;
+            placerCourbe(geste.fin - dx / t.largeur * geste.nb, geste.nb);
+        }
+    });
+    const lacher = e => {
+        if (!pointeurs.delete(e.pointerId)) return;
+        if (pointeurs.size) debuter(); else { geste = null; zone.classList.remove("saisi"); }
+    };
+    zone.addEventListener("pointerup", lacher);
+    zone.addEventListener("pointercancel", lacher);
+    // Après un glissement, le « clic » de fin ne doit pas ouvrir le détail d'une barre.
+    zone.addEventListener("click", e => { if (aBouge) { e.stopPropagation(); aBouge = false; } }, true);
+    // Safari (iPad) : le pincement ne doit pas zoomer toute la page.
+    zone.addEventListener("gesturestart", e => e.preventDefault());
+    zone.addEventListener("touchmove", e => { if (e.touches.length > 1) e.preventDefault(); }, { passive: false });
+    // Souris et pavé tactile : molette horizontale pour défiler, Ctrl + molette pour zoomer.
+    zone.addEventListener("wheel", e => {
+        const t = trace();
+        if (!COURBE.barres.length || !t.largeur) return;
+        if (e.ctrlKey) {
+            e.preventDefault();
+            const nb = COURBE.nb * Math.exp(e.deltaY / 200);
+            const ancre = COURBE.fin - COURBE.nb + (e.clientX - t.gauche) / t.largeur * COURBE.nb;
+            const nbBorne = Math.max(COURBE.min, Math.min(COURBE.barres.length, nb));
+            placerCourbe(ancre - (e.clientX - t.gauche) / t.largeur * nbBorne + nbBorne, nbBorne);
+        } else if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) {
+            e.preventDefault();
+            molette += e.deltaX / t.largeur * COURBE.nb;
+            const pas = Math.trunc(molette);
+            if (pas) { molette -= pas; placerCourbe(COURBE.fin + pas, COURBE.nb); }
+        }
+    }, { passive: false });
+})();
+
 function dessinerDetails() {
-    const lignes = PERIODE_DETAILS === "30j" ? STATS_VISITES.detail_30j : STATS_VISITES.detail_tout;
+    // detail_7j n'existe qu'avec le Worker admin à jour : liste vide en attendant son déploiement.
+    const lignes = ({ "7j": STATS_VISITES.detail_7j, "30j": STATS_VISITES.detail_30j,
+                      "tout": STATS_VISITES.detail_tout })[PERIODE_DETAILS] || [];
     const de = dim => lignes.filter(l => l.dimension === dim)
         .map(l => ({ valeur: l.valeur, visites: Number(l.visites), pages_vues: Number(l.pages_vues) }));
 
