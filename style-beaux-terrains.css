@@ -213,9 +213,10 @@
    « Les communes les mieux équipées » grise. */
 .beaux-terrains-accueil {
     background-color: #fff;
-    /* 40px en bas + les 16px de padding du scroller : les 56px sous le contenu des autres bandes
-       de l'accueil (voir #regions-section dans style-accueil-provinces.css). */
-    padding: 40px 20px 40px;
+    /* Rythme vertical commun aux bandes de l'accueil (05/12/2026) : clamp(56px, 7vw, 96px), soit
+       56px sur téléphone et 96px sur grand écran, en haut comme en bas (voir #regions-section dans
+       style-accueil-provinces.css). En bas, on retire les 16px de padding du scroller. */
+    padding: clamp(56px, 7vw, 96px) 20px calc(clamp(56px, 7vw, 96px) - 16px);
 }
 
 /* ---- Titre : deux variantes selon la page ---- */
@@ -223,7 +224,7 @@
    (.beaux-terrains-region h2 ci-dessous). Anciennement centré comme .provinces-container h2,
    qui lui reste centré : seul ce titre du carrousel change. */
 .beaux-terrains-accueil h2 {
-    margin: 0 0 24px;
+    margin: 0 0 clamp(24px, 2.5vw, 32px);
     font-size: 26px;
     color: #1D2619;
     text-align: left;
