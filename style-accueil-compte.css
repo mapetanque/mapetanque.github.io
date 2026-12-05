@@ -11,7 +11,9 @@
 .compte-accueil {
     background: #1D2619;
     color: #fff;
-    padding: 52px 20px 0;
+    /* Haut : rythme vertical commun aux bandes de l'accueil (voir #regions-section dans
+       style-accueil-provinces.css). Pas de bas : le téléphone dessiné est coupé par le bord. */
+    padding: clamp(56px, 7vw, 96px) 20px 0;
     overflow: hidden;
 }
 
@@ -30,7 +32,7 @@
 .compte-accueil-texte {
     flex: 1 1 420px;
     min-width: 0;
-    padding-bottom: 52px;
+    padding-bottom: clamp(56px, 7vw, 96px);
 }
 
 .compte-accueil-bloc {
@@ -441,7 +443,7 @@
 
 /* ---- Tablette et téléphone : le téléphone passe sous le texte, réduit et coupé plus haut ---- */
 @media (max-width: 760px) {
-    .compte-accueil { padding: 40px 16px 0; }
+    .compte-accueil { padding-left: 16px; padding-right: 16px; }
     .compte-accueil-contenu { flex-direction: column; align-items: stretch; gap: 8px; }
     .compte-accueil-texte { flex-basis: auto; padding-bottom: 8px; }
     .compte-accueil-bloc { gap: 14px; }

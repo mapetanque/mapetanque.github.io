@@ -104,7 +104,7 @@
 
 #provinces-section {
     background-color: #ffffff;
-    padding: 24px 20px 56px;
+    padding: clamp(32px, 3.5vw, 48px) 20px clamp(56px, 7vw, 96px);
 }
 
 .provinces-container {
@@ -113,7 +113,7 @@
 }
 
 .provinces-container h2 {
-    margin: 0 0 22px;
+    margin: 0 0 clamp(24px, 2.5vw, 32px);
     font-size: 26px;
     color: #1D2619;
     text-align: center;
@@ -129,11 +129,13 @@
 
 #regions-section {
     background-color: #ffffff;
-    /* Écarts des bandes de l'accueil : 40px entre le bord haut d'une bande et son titre, 56px
-       sous son contenu (comme .communes-equipees). Régions et provinces forment une seule bande
-       blanche : 16px en bas ici, plus les 24px du haut de #provinces-section, ~40px entre les
-       tuiles des régions et le titre suivant. */
-    padding: 40px 20px 16px;
+    /* Rythme vertical des bandes de l'accueil (05/12/2026) : clamp(56px, 7vw, 96px) (56px sur
+       téléphone, 96px sur grand écran) entre le bord d'une bande et son contenu, en haut comme en
+       bas (mêmes valeurs dans style-beaux-terrains.css, style-accueil-contribuer.css,
+       style-accueil-compte.css). Régions et provinces forment une seule bande blanche : le bas
+       d'ici plus le haut de #provinces-section laissent 48 à 72px entre les tuiles des régions
+       et le titre suivant. */
+    padding: clamp(56px, 7vw, 96px) 20px clamp(16px, 2vw, 24px);
 }
 
 .regions-tiles-grid {
@@ -179,15 +181,15 @@
 
 .communes-equipees {
     background-color: #f7f9f6;
-    padding: 40px 20px 56px;
+    padding: clamp(56px, 7vw, 96px) 20px;
 }
 
 .communes-equipees h2 {
-    margin-bottom: 6px;
+    margin-bottom: 8px;
 }
 
 .communes-equipees-intro {
-    margin: 0 0 28px;
+    margin: 0 0 clamp(28px, 3vw, 40px);
     text-align: center;
     color: #56604F;
     font-size: 15px;
@@ -271,7 +273,7 @@
 }
 
 .communes-equipees-tout {
-    margin: 22px 0 0;
+    margin: 32px 0 0;
     text-align: center;
     font-size: 15px;
 }

@@ -10,7 +10,9 @@
 
 .contribuer {
     background: #F7F9F6;
-    padding: 64px 20px;
+    /* Rythme vertical commun aux bandes de l'accueil (voir #regions-section dans
+       style-accueil-provinces.css) : 56px sur téléphone, 96px sur grand écran. */
+    padding: clamp(56px, 7vw, 96px) 20px;
     color: #1D2619;
 }
 .contribuer[hidden] { display: none; }
@@ -20,13 +22,13 @@
     margin: 0 auto;
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    gap: 28px clamp(32px, 5vw, 72px);
+    gap: 32px clamp(40px, 6vw, 88px);
     align-items: start;
 }
 
-.contribuer-texte { display: grid; gap: 24px; }
+.contribuer-texte { display: grid; gap: 32px; }
 .contribuer-entete,
-.contribuer-proche { display: grid; gap: 16px; justify-items: start; }
+.contribuer-proche { display: grid; gap: 20px; justify-items: start; }
 
 .contribuer-accroche {
     margin: 0;
@@ -50,10 +52,10 @@
 }
 .contribuer-titre .chiffre { color: #3D7A2A; }
 
-.contribuer-intro { margin: 0; color: #56604F; max-width: 32em; }
+.contribuer-intro { margin: 0; color: #56604F; max-width: 32em; font-size: 17px; line-height: 1.6; }
 
 /* Jauge : part des terrains qui ont déjà une photo. */
-.contribuer-jauge { width: 100%; max-width: 440px; display: grid; gap: 6px; }
+.contribuer-jauge { width: 100%; max-width: 440px; display: grid; gap: 8px; margin-top: 4px; }
 .contribuer-jauge-barre { height: 10px; border-radius: 5px; background: #E2E6DE; overflow: hidden; }
 .contribuer-jauge-barre span { display: block; height: 100%; border-radius: 5px; background: #74C15A; transition: width 0.8s ease; }
 .contribuer-jauge-legende { font-size: 13px; color: #56604F; }
@@ -118,17 +120,17 @@
 .contribuer-lien-carte:hover { text-decoration: underline; }
 
 /* ---- Cartes « action → points » ---- */
-.contribuer-cote { display: grid; gap: 12px; }
-.contribuer-actions { display: grid; gap: 10px; }
+.contribuer-cote { display: grid; gap: 16px; }
+.contribuer-actions { display: grid; gap: 12px; }
 
 .contribuer-action {
     display: grid;
     grid-template-columns: 44px 1fr auto;
     align-items: center;
-    gap: 14px;
+    gap: 16px;
     box-sizing: border-box;
     width: 100%;
-    padding: 14px 16px 14px 14px;
+    padding: 18px 20px 18px 18px;
     background: #fff;
     border: 1px solid #E2E6DE;
     border-radius: 16px;
@@ -160,7 +162,6 @@
     font-size: 17px;
     line-height: 1.25;
 }
-.contribuer-action-texte { display: block; font-size: 14px; color: #56604F; line-height: 1.4; margin-top: 2px; }
 
 .contribuer-action-points { text-align: center; line-height: 1; }
 .contribuer-action-points b {
@@ -176,9 +177,9 @@
 .contribuer-badge {
     display: grid;
     grid-template-columns: 84px 1fr;
-    gap: 16px;
+    gap: 20px;
     align-items: center;
-    padding: 16px;
+    padding: 20px;
     background: #fff;
     border: 1px solid #E2E6DE;
     border-radius: 16px;
@@ -220,7 +221,7 @@
 
 /* ---- Téléphone : titre, cartes, bouton « près de moi », badge ---- */
 @media (max-width: 860px) {
-    .contribuer { padding: 44px 16px; }
+    .contribuer { padding-left: 16px; padding-right: 16px; }
     .contribuer-contenu { grid-template-columns: minmax(0, 1fr); }
     .contribuer-titre { font-size: 22px; }
     .contribuer-accroche { font-size: 26px; }
@@ -230,11 +231,11 @@
     .contribuer-actions { order: 2; }
     .contribuer-proche { order: 3; }
     .contribuer-badge { order: 4; }
-    .contribuer-regle { order: 5; margin-top: -16px; }
+    .contribuer-regle { order: 5; margin-top: -20px; }
 }
 
 @media (max-width: 420px) {
-    .contribuer-action { grid-template-columns: 40px 1fr auto; gap: 12px; padding: 12px; }
+    .contribuer-action { grid-template-columns: 40px 1fr auto; gap: 14px; padding: 14px 16px 14px 14px; }
     .contribuer-action .contribuer-rond { width: 40px; height: 40px; }
     .contribuer-action strong { font-size: 16px; }
     .contribuer-bouton { padding: 12px 18px; font-size: 15px; }
