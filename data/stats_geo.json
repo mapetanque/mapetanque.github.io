@@ -186,7 +186,7 @@
           "Nivelles": 2,
           "Villers-la-Ville": 2,
           "Rebecq-Rognon": 1,
-          "Roux-Miroir": 1,
+          "Incourt": 1,
           "Beauvechain": 1,
           "Wavre": 1
         }
@@ -242,7 +242,7 @@
     "communes": {}
   },
   "flandre": {
-    "total": 1233,
+    "total": 1234,
     "provinces": {
       "brabant_flamand": {
         "total": 221,
@@ -443,7 +443,7 @@
         }
       },
       "flandre_occidentale": {
-        "total": 224,
+        "total": 225,
         "communes": {
           "Zedelgem": 2,
           "Gullegem": 9,
@@ -470,7 +470,7 @@
           "Nieuwpoort": 7,
           "Oostrozebeke": 2,
           "Zonnebeke": 2,
-          "Knokke-Heist": 4,
+          "Knokke-Heist": 5,
           "Gits": 3,
           "Wervik": 1,
           "Staden": 1,
