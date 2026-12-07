@@ -242,7 +242,7 @@
     "communes": {}
   },
   "flandre": {
-    "total": 1234,
+    "total": 1235,
     "provinces": {
       "brabant_flamand": {
         "total": 221,
@@ -371,7 +371,7 @@
         }
       },
       "flandre_orientale": {
-        "total": 301,
+        "total": 302,
         "communes": {
           "Dendermonde": 5,
           "Wetteren": 3,
@@ -380,6 +380,7 @@
           "Hamme": 4,
           "Sint-Martens-Latem": 5,
           "Aalst": 13,
+          "Deinze": 9,
           "Sinaai": 6,
           "Mere": 2,
           "Etikhove": 1,
@@ -393,7 +394,6 @@
           "Lembeke": 2,
           "Wichelen": 7,
           "Melle": 3,
-          "Deinze": 8,
           "Gijzenzele": 1,
           "Zingem": 2,
           "Assenede": 1,
