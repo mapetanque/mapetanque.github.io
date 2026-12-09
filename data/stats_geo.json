@@ -1,9 +1,9 @@
 {
   "wallonie": {
-    "total": 542,
+    "total": 543,
     "provinces": {
       "liege": {
-        "total": 171,
+        "total": 172,
         "communes": {
           "Fléron": 3,
           "Ougrée": 1,
@@ -14,7 +14,7 @@
           "Ouffet": 1,
           "Verviers": 2,
           "Visé": 2,
-          "Blegny": 4,
+          "Blegny": 5,
           "Wanze": 2,
           "Remicourt": 1,
           "Braives": 2,
