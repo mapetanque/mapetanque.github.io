@@ -6981,13 +6981,19 @@
       "credit_url": "https://www.mapillary.com/map/im/3544898138993846"
     }
   ],
+  "way/930756623": [
+    {
+      "mapillary_id": "3098770643742839",
+      "credit_url": "https://www.mapillary.com/map/im/3098770643742839"
+    }
+  ],
   "node/14273172910": [
     {
       "id_local": "visiteur-915",
       "photo_site": "https://mapetanque.be/mapetanque-photos/visiteurs/915.webp",
       "grande": "https://mapetanque-admin.mapetanque.workers.dev/photo/915.webp",
       "credit_nom": "RémyL",
-      "niveau_cartographe": 2,
+      "niveau_cartographe": 3,
       "mapillary_id": "930290136623966",
       "credit_url": "https://www.mapillary.com/map/im/930290136623966"
     },
@@ -6996,7 +7002,7 @@
       "photo_site": "https://mapetanque.be/mapetanque-photos/visiteurs/916.webp",
       "grande": "https://mapetanque-admin.mapetanque.workers.dev/photo/916.webp",
       "credit_nom": "RémyL",
-      "niveau_cartographe": 2,
+      "niveau_cartographe": 3,
       "mapillary_id": "2160105581260747",
       "credit_url": "https://www.mapillary.com/map/im/2160105581260747",
       "de": "node/14273172127"
@@ -7008,7 +7014,7 @@
       "photo_site": "https://mapetanque.be/mapetanque-photos/visiteurs/916.webp",
       "grande": "https://mapetanque-admin.mapetanque.workers.dev/photo/916.webp",
       "credit_nom": "RémyL",
-      "niveau_cartographe": 2,
+      "niveau_cartographe": 3,
       "mapillary_id": "2160105581260747",
       "credit_url": "https://www.mapillary.com/map/im/2160105581260747"
     },
@@ -7017,7 +7023,7 @@
       "photo_site": "https://mapetanque.be/mapetanque-photos/visiteurs/915.webp",
       "grande": "https://mapetanque-admin.mapetanque.workers.dev/photo/915.webp",
       "credit_nom": "RémyL",
-      "niveau_cartographe": 2,
+      "niveau_cartographe": 3,
       "mapillary_id": "930290136623966",
       "credit_url": "https://www.mapillary.com/map/im/930290136623966",
       "de": "node/14273172910"
@@ -7029,7 +7035,7 @@
       "photo_site": "https://mapetanque.be/mapetanque-photos/visiteurs/917.webp",
       "grande": "https://mapetanque-admin.mapetanque.workers.dev/photo/917.webp",
       "credit_nom": "RémyL",
-      "niveau_cartographe": 2,
+      "niveau_cartographe": 3,
       "mapillary_id": "1013138325129800",
       "credit_url": "https://www.mapillary.com/map/im/1013138325129800"
     },
@@ -7038,7 +7044,7 @@
       "photo_site": "https://mapetanque.be/mapetanque-photos/visiteurs/918.webp",
       "grande": "https://mapetanque-admin.mapetanque.workers.dev/photo/918.webp",
       "credit_nom": "RémyL",
-      "niveau_cartographe": 2,
+      "niveau_cartographe": 3,
       "mapillary_id": "2075097253114735",
       "credit_url": "https://www.mapillary.com/map/im/2075097253114735",
       "de": "way/866603646"
@@ -7050,7 +7056,7 @@
       "photo_site": "https://mapetanque.be/mapetanque-photos/visiteurs/918.webp",
       "grande": "https://mapetanque-admin.mapetanque.workers.dev/photo/918.webp",
       "credit_nom": "RémyL",
-      "niveau_cartographe": 2,
+      "niveau_cartographe": 3,
       "mapillary_id": "2075097253114735",
       "credit_url": "https://www.mapillary.com/map/im/2075097253114735"
     },
@@ -7059,7 +7065,7 @@
       "photo_site": "https://mapetanque.be/mapetanque-photos/visiteurs/917.webp",
       "grande": "https://mapetanque-admin.mapetanque.workers.dev/photo/917.webp",
       "credit_nom": "RémyL",
-      "niveau_cartographe": 2,
+      "niveau_cartographe": 3,
       "mapillary_id": "1013138325129800",
       "credit_url": "https://www.mapillary.com/map/im/1013138325129800",
       "de": "way/866603645"
