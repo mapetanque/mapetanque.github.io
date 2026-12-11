@@ -1,6 +1,6 @@
 {
   "wallonie": {
-    "total": 543,
+    "total": 544,
     "provinces": {
       "liege": {
         "total": 172,
@@ -133,7 +133,7 @@
         }
       },
       "luxembourg": {
-        "total": 64,
+        "total": 65,
         "communes": {
           "Haut-Fays": 1,
           "Saint-Hubert": 3,
@@ -141,6 +141,7 @@
           "Ronzon": 2,
           "La Roche-en-Ardenne": 13,
           "Léglise": 2,
+          "Hampteau": 1,
           "Marche-en-Famenne": 1,
           "Vielsalm": 6,
           "Meix-devant-Virton": 1,
