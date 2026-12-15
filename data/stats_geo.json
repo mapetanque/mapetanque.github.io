@@ -6,7 +6,7 @@
         "total": 172,
         "communes": {
           "Fléron": 3,
-          "Ougrée": 1,
+          "Seraing": 5,
           "Filot": 1,
           "Bütgenbach": 1,
           "Liège": 24,
@@ -29,7 +29,6 @@
           "Warsage": 1,
           "Waremme": 5,
           "Dison": 1,
-          "Seraing": 4,
           "Saint-Nicolas": 1,
           "Aywaille": 4,
           "Lontzen": 2,
@@ -135,7 +134,7 @@
       "luxembourg": {
         "total": 65,
         "communes": {
-          "Haut-Fays": 1,
+          "Daverdisse": 1,
           "Saint-Hubert": 3,
           "Bastogne": 2,
           "Ronzon": 2,
