@@ -242,7 +242,7 @@
     "communes": {}
   },
   "flandre": {
-    "total": 1235,
+    "total": 1236,
     "provinces": {
       "brabant_flamand": {
         "total": 221,
@@ -443,12 +443,12 @@
         }
       },
       "flandre_occidentale": {
-        "total": 225,
+        "total": 226,
         "communes": {
           "Zedelgem": 2,
           "Gullegem": 9,
           "Izegem": 8,
-          "Brugge": 27,
+          "Brugge": 28,
           "Kortrijk": 5,
           "Zwevegem": 2,
           "Tielt": 10,

@@ -1110,6 +1110,7 @@
 "way/1590184935":{"calcule_le":"2026-12-06","banc":0,"jeux":287,"parking":170,"arret":314,"fietssnelweg":180,"routes":{"residential":8}},
 "way/1591853898":{"calcule_le":"2026-12-09","arret":104,"routes":{"secondary":52,"residential":1}},
 "way/159529249":{"calcule_le":"2026-10-01","parking":149,"arret":319,"routes":{"residential":7}},
+"way/1595647881":{"calcule_le":"2026-12-19","jeux":6,"parking":404,"arret":154,"routes":{"residential":6},"eau":{"plan_eau_petit":9}},
 "way/159743068":{"calcule_le":"2026-10-01","jeux":41,"parking":21,"arret":472,"routes":{"motorway":327},"eau":{"plan_eau":67,"plan_eau_petit":101},"nature":{"parc":16.2}},
 "way/160501924":{"calcule_le":"2026-10-01","jeux":181,"parking":33,"arret":204,"routes":{"residential":7}},
 "way/164164265":{"calcule_le":"2026-10-01","banc":1,"jeux":110,"parking":279,"arret":530,"voie_verte":123,"routes":{"residential":11},"eau":{"ruisseau":39},"nature":{"loisirs":1.4}},
