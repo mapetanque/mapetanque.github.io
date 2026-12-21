@@ -6994,6 +6994,20 @@
       "miniature_locale": "/images/mapillary-360/1711206490596200-20261220174418.webp"
     }
   ],
+  "way/1596036506": [
+    {
+      "mapillary_id": "1876210950369019",
+      "credit_url": "https://www.mapillary.com/app/?pKey=1876210950369019&focus=photo&x=0.2855228549309836&y=0.48242304426810473&zoom=0.3",
+      "miniature_locale": "/images/mapillary-360/1876210950369019-20261221132726.webp"
+    }
+  ],
+  "way/1596135967": [
+    {
+      "mapillary_id": "1472100995070722",
+      "credit_url": "https://www.mapillary.com/app/?pKey=1472100995070722&focus=photo&x=0.32484663826525373&y=0.496056871670605&zoom=0.85",
+      "miniature_locale": "/images/mapillary-360/1472100995070722-20261221132756.webp"
+    }
+  ],
   "node/14273172910": [
     {
       "id_local": "visiteur-915",
