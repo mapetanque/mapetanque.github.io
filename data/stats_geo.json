@@ -242,10 +242,10 @@
     "communes": {}
   },
   "flandre": {
-    "total": 1239,
+    "total": 1240,
     "provinces": {
       "brabant_flamand": {
-        "total": 221,
+        "total": 222,
         "communes": {
           "Tienen": 3,
           "Sint-Genesius-Rode - Rhode-Saint-Genèse": 5,
@@ -273,7 +273,7 @@
           "Everberg": 3,
           "Winksele": 2,
           "Beigem": 2,
-          "Tervuren": 1,
+          "Tervuren": 2,
           "Sint-Martens-Lennik": 1,
           "Onze-Lieve-Vrouw-Lombeek": 2,
           "Schoonderbuken": 2,
