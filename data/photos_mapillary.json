@@ -7008,6 +7008,13 @@
       "miniature_locale": "/images/mapillary-360/1472100995070722-20261221132756.webp"
     }
   ],
+  "way/874738468": [
+    {
+      "mapillary_id": "1013971696370419",
+      "credit_url": "https://www.mapillary.com/app/?pKey=1013971696370419&focus=photo&x=0.7022673104671644&y=0.5378099136978179&zoom=0",
+      "miniature_locale": "/images/mapillary-360/1013971696370419-20261223191656.webp"
+    }
+  ],
   "node/14273172910": [
     {
       "id_local": "visiteur-915",
