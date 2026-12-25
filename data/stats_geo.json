@@ -1,6 +1,6 @@
 {
   "wallonie": {
-    "total": 544,
+    "total": 549,
     "provinces": {
       "liege": {
         "total": 172,
@@ -192,7 +192,7 @@
         }
       },
       "hainaut": {
-        "total": 109,
+        "total": 114,
         "communes": {
           "Mouscron": 3,
           "Loverval": 1,
@@ -230,7 +230,7 @@
           "Ellezelles": 1,
           "Thuin": 2,
           "Sart-à-Rèves": 1,
-          "Harchies": 1,
+          "Harchies": 6,
           "Beaumont": 1,
           "Gerpinnes": 3,
           "Villers-Poterie": 1,
