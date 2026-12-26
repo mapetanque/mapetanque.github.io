@@ -127,7 +127,22 @@ jobs:
 
           git commit -m "Mise à jour quotidienne OSM" || exit 0
 
-          # Le workflow de publication des photos commite lui aussi : on se remet
-          # à jour avant de pousser, sinon le push serait refusé.
-          git pull --rebase
+          # Le workflow de publication des photos commite lui aussi, y compris l'index de recherche
+          # et les pages commune : on se remet à jour avant de pousser, sinon le push serait refusé.
+          # En cas de conflit sur ces fichiers générés, la version d'ici l'emporte (dans un rebase,
+          # « theirs » désigne le commit rejoué)...
+          avant=$(git rev-parse HEAD)
+          git pull --rebase -X theirs
+
+          # ... puis, si quelque chose est arrivé entre-temps, ils sont recalculés avec les
+          # nouvelles photos. Un échec n'empêche pas de pousser la mise à jour.
+          if [ "$(git rev-parse HEAD)" != "$avant" ]; then
+            if python scripts/generer_communes.py; then
+              git add -- '*.html' data/recherche.json data/communes_liens.json data/sitemap_dates.json sitemap.xml llms.txt
+              git diff --cached --quiet || git commit -m "Pages commune recalculées avec les dernières photos"
+            else
+              git reset --hard
+            fi
+          fi
+
           git push
