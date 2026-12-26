@@ -9,6 +9,8 @@
 # miniatures des photos plates qui en manquent, puis commite le tout. Le travail
 # est fait par scripts/publier_photos.py (avec scripts/miniature_360.py pour les
 # 360° et scripts/miniature_plate.py pour les photos plates et celles des visiteurs).
+# Enfin, recalcule l'index de recherche et les pages commune (generer_communes.py), pour
+# que la photo apparaisse aussitôt sur les tuiles, et pas seulement dans les fiches.
 #
 # Lancé chaque jour à 5 h UTC, après la mise à jour OSM quotidienne (3 h 17),
 # et à la demande par le bouton « Publier maintenant » de la page admin.
@@ -99,6 +101,7 @@ jobs:
       # est déjà poussé par le script : ses miniatures sont en ligne avant que
       # photos_mapillary.json ne les cite.
       - name: Sauvegarde des changements
+        id: sauvegarde
         if: ${{ !cancelled() }}
         run: |
           git add data/photos_mapillary.json images/mapillary-360 data/miniatures_plates.json images/mapillary-plates
@@ -108,3 +111,32 @@ jobs:
           # avant de pousser.
           git pull --rebase
           git push
+
+      # Les fiches lisent photos_mapillary.json, mais les tuiles (liste de la page carte, pages
+      # commune) ont leur photo inscrite d'avance dans data/recherche.json et commune/*.html :
+      # sans cette étape, elles attendaient la mise à jour OSM suivante, jusqu'à une journée.
+      # Quelques secondes, aucun appel réseau, rien à commiter si rien ne change.
+      # Toujours calculé sur la dernière version de main, et recommencé si un autre workflow a
+      # poussé entre-temps : jamais de fusion de fichiers générés. Jamais bloquant : les photos
+      # sont déjà sauvegardées, et la mise à jour OSM refait ce calcul de toute façon.
+      - name: Tuiles et pages commune
+        if: ${{ !cancelled() && steps.sauvegarde.outcome == 'success' }}
+        continue-on-error: true
+        timeout-minutes: 10
+        run: |
+          for essai in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            python scripts/generer_communes.py
+            git add -- '*.html' data/recherche.json data/communes_liens.json data/sitemap_dates.json sitemap.xml llms.txt
+            if git diff --cached --quiet; then
+              echo "Tuiles et pages commune déjà à jour."
+              exit 0
+            fi
+            git commit -m "Photos sur les tuiles et les pages commune"
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+          done
+          echo "Envoi refusé trois fois : la prochaine mise à jour OSM s'en chargera."
+          exit 1
