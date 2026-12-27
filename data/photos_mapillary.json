@@ -7015,6 +7015,13 @@
       "miniature_locale": "/images/mapillary-360/1013971696370419-20261223191656.webp"
     }
   ],
+  "way/1597868698": [
+    {
+      "mapillary_id": "1286288326662123",
+      "credit_url": "https://www.mapillary.com/app/?pKey=1286288326662123&focus=photo&x=0.1982652139109411&y=0.45223439633777346&zoom=0",
+      "miniature_locale": "/images/mapillary-360/1286288326662123-20261227172000.webp"
+    }
+  ],
   "node/14273172910": [
     {
       "id_local": "visiteur-915",
@@ -7155,7 +7162,9 @@
       "id_local": "visiteur-951",
       "photo_site": "https://mapetanque.be/mapetanque-photos/visiteurs/951.webp",
       "grande": "https://mapetanque-admin.mapetanque.workers.dev/photo/951.webp",
-      "credit_nom": "Dimitri"
+      "credit_nom": "Dimitri",
+      "mapillary_id": "1611813197343224",
+      "credit_url": "https://www.mapillary.com/map/im/1611813197343224"
     }
   ],
   "way/1426362955": [
@@ -7212,6 +7221,8 @@
       "photo_site": "https://mapetanque.be/mapetanque-photos/visiteurs/951.webp",
       "grande": "https://mapetanque-admin.mapetanque.workers.dev/photo/951.webp",
       "credit_nom": "Dimitri",
+      "mapillary_id": "1611813197343224",
+      "credit_url": "https://www.mapillary.com/map/im/1611813197343224",
       "de": "way/1597555815"
     }
   ],
@@ -7221,6 +7232,8 @@
       "photo_site": "https://mapetanque.be/mapetanque-photos/visiteurs/951.webp",
       "grande": "https://mapetanque-admin.mapetanque.workers.dev/photo/951.webp",
       "credit_nom": "Dimitri",
+      "mapillary_id": "1611813197343224",
+      "credit_url": "https://www.mapillary.com/map/im/1611813197343224",
       "de": "way/1597555815"
     }
   ],
@@ -7230,6 +7243,8 @@
       "photo_site": "https://mapetanque.be/mapetanque-photos/visiteurs/951.webp",
       "grande": "https://mapetanque-admin.mapetanque.workers.dev/photo/951.webp",
       "credit_nom": "Dimitri",
+      "mapillary_id": "1611813197343224",
+      "credit_url": "https://www.mapillary.com/map/im/1611813197343224",
       "de": "way/1597555815"
     }
   ],
@@ -7239,6 +7254,8 @@
       "photo_site": "https://mapetanque.be/mapetanque-photos/visiteurs/951.webp",
       "grande": "https://mapetanque-admin.mapetanque.workers.dev/photo/951.webp",
       "credit_nom": "Dimitri",
+      "mapillary_id": "1611813197343224",
+      "credit_url": "https://www.mapillary.com/map/im/1611813197343224",
       "de": "way/1597555815"
     }
   ],
