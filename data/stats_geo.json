@@ -242,7 +242,7 @@
     "communes": {}
   },
   "flandre": {
-    "total": 1240,
+    "total": 1241,
     "provinces": {
       "brabant_flamand": {
         "total": 222,
@@ -304,7 +304,7 @@
         }
       },
       "anvers": {
-        "total": 294,
+        "total": 295,
         "communes": {
           "Willebroek": 5,
           "Mechelen": 7,
@@ -312,7 +312,7 @@
           "Merksplas": 4,
           "Stabroek": 4,
           "Lint": 5,
-          "Antwerpen": 46,
+          "Antwerpen": 47,
           "Putte": 1,
           "Westerlo": 10,
           "Bonheiden": 6,
@@ -524,7 +524,7 @@
           "Lommel": 6,
           "Overpelt": 2,
           "Leopoldsburg": 3,
-          "Houthalen": 5,
+          "Houthalen": 1,
           "Kinrooi": 6,
           "Sint-Truiden": 7,
           "Tessenderlo": 1,
@@ -537,6 +537,7 @@
           "Eksel": 4,
           "Halen": 3,
           "Riksingen": 2,
+          "Houthalen-Helchteren": 6,
           "Alken": 3,
           "Heers": 2,
           "Overrepen": 2,
@@ -548,7 +549,6 @@
           "Kerniel": 2,
           "Bree": 2,
           "Jesseren": 1,
-          "Houthalen-Helchteren": 2,
           "Maasmechelen": 4,
           "Lanaken": 3,
           "Borgloon": 2,
