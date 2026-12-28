@@ -1,6 +1,6 @@
 {
   "wallonie": {
-    "total": 549,
+    "total": 550,
     "provinces": {
       "liege": {
         "total": 172,
@@ -166,7 +166,7 @@
         }
       },
       "brabant_wallon": {
-        "total": 63,
+        "total": 64,
         "communes": {
           "Walhain-Saint-Paul": 2,
           "Genappe": 1,
@@ -177,7 +177,7 @@
           "Tubize": 8,
           "Bierghes": 13,
           "Perwez": 4,
-          "Braine-l'Alleud": 4,
+          "Braine-l'Alleud": 5,
           "Court-Saint-Etienne": 1,
           "Chaumont-Gistoux": 1,
           "Ramillies": 3,

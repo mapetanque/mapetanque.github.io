@@ -1121,6 +1121,7 @@
 "way/1597555814":{"calcule_le":"2026-12-25","jeux":199,"parking":38,"arret":266,"routes":{"residential":38},"eau":{"etang_petit":39}},
 "way/1597555815":{"calcule_le":"2026-12-25","jeux":197,"parking":34,"arret":262,"routes":{"residential":34},"eau":{"etang_petit":42}},
 "way/1597868698":{"calcule_le":"2026-12-27","banc":0,"jeux":42,"parking":34,"arret":305},
+"way/1598092399":{"calcule_le":"2026-12-28","parking":181,"arret":413,"eau":{"lac":93,"ruisseau":66},"nature":{"parc":15.4}},
 "way/160501924":{"calcule_le":"2026-10-01","jeux":181,"parking":33,"arret":204,"routes":{"residential":7}},
 "way/164164265":{"calcule_le":"2026-10-01","banc":1,"jeux":110,"parking":279,"arret":530,"voie_verte":123,"routes":{"residential":11},"eau":{"ruisseau":39},"nature":{"loisirs":1.4}},
 "way/165900033":{"calcule_le":"2026-10-01","banc":4,"jeux":20,"parking":71,"arret":101,"voie_verte":17,"routes":{"tertiary":86,"residential":7,"unclassified":13},"eau":{"plan_eau_petit":193,"riviere":81,"ruisseau":109},"nature":{"loisirs":0.1}},

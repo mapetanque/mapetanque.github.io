@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "mis_a_jour": "2026-12-27",
+  "mis_a_jour": "2026-12-28",
   "features": [
     {
       "type": "Feature",
@@ -8254,7 +8254,7 @@
         "commune": "Bredene",
         "province": "flandre_occidentale",
         "region": "flandre",
-        "photo_url": "https://scontent-iad6-1.xx.fbcdn.net/m1/v/t6/AQObaG_zKxPNxY1BHdliPXiUvSdMTkKQA6pmE-NerE_3VYcrX7RGQyNFPdqBszIfj5_TYWfl3Mfv7Ofqyw1xxm3fGmkkBGGJzTawzvxsDb240yD0xR5x-EMisXtxc__yAC_292cfY8BZCxaqyjfabkCdSYtngpkwMputRxapyFMKFQ?_nc_sid=49dc0d&_nc_ht=scontent-iad6-1.xx.fbcdn.net&stp=s1024x576_tt6&ccb=19-1&_nc_gid=PGr8CLRc9aOmpSfppqH83Q&edm=ALXxkZ8EAAAA&_nc_zt=14&_nc_enc=U-EX_gIoI74JeaG2A5GrNPVe6inqrBRzrtG2gzmNgMlztgWWHBi1bqdKS_OpBVpOLG_8W6ZDhWMkDYvp3PCXmTrlLKMRVc-OhAs&oh=00_AQb0WFqkTeRHNkgeGBXkn8d_8x0T6cEvzCIodd5uB0f2GQ&oe=6B585D98",
+        "photo_url": "https://scontent-iad3-1.xx.fbcdn.net/m1/v/t6/AQObaG_zKxPNxY1BHdliPXiUvSdMTkKQA6pmE-NerE_3VYcrX7RGQyNFPdqBszIfj5_TYWfl3Mfv7Ofqyw1xxm3fGmkkBGGJzTawzvxsDb240yD0xR5x-EMisXtxc__yAC_292cfY8BZCxaqyjfabkCdSYtngpkwMputRxapyFMKFQ?_nc_sid=49dc0d&_nc_ht=scontent-iad3-1.xx.fbcdn.net&stp=s1024x576_tt6&ccb=19-1&_nc_gid=ElOBE6LKHLILln70vAXcCA&edm=ALXxkZ8EAAAA&_nc_zt=14&_nc_enc=VIEHQaw4uAZ0ZNUgAxlMim4Kj3MGngufrItbgDWbPxA49o33vdGFm-nzPPoQmzFm2AmIq9Mk7n0SNTTeKb_CpNv9xzrmISbkmO4&oh=00_AQadFly6-x-v7y4kZIXwiEzjE3IgNm-uL5cqillp-tLhIw&oe=6B59AF18",
         "photo_source": "mapillary",
         "photo_credit_url": "https://www.mapillary.com/app/?pKey=283988963431148&focus=photo",
         "env": {
@@ -11828,7 +11828,7 @@
         "commune": "Knokke-Heist",
         "province": "flandre_occidentale",
         "region": "flandre",
-        "photo_url": "https://scontent-iad6-1.xx.fbcdn.net/m1/v/t6/AQMf_Yb7sgn2HtrhW_6VC0c3gNeSEqWcQrStUCOJgQQS_cGjvetA2ZiQTBxMFUq625Le4tBrGfxkE5kCmz4LxQPtyjoh4DWxfgxhM8HEYMnM_IZHy_emxlqMC6g7rrsPAg3kBJYIsFnsMxUPt82Xc0wmmChwgRq1je69gRbfpQwEZa4?_nc_sid=49dc0d&_nc_ht=scontent-iad6-1.xx.fbcdn.net&stp=s1024x896_tt6&ccb=19-1&_nc_gid=krWcBHilOqsU3pCK2hAQRg&edm=ALXxkZ8EAAAA&_nc_zt=14&_nc_enc=U3AiAMmAbjKRGJpLmR7yCwtVoiD2daLyBM9hwRe2_hhTi0eHfqr7BLxMzxcQOEbGHep9zMFWP_nOFryfd6LVszG7ah0wS0WBUVA&oh=00_AQaH6EPmWCJETHhHDUkCUFHDsNh9ArO_i1y1mK-XLrdAnw&oe=6B586915",
+        "photo_url": "https://scontent-iad3-1.xx.fbcdn.net/m1/v/t6/AQMf_Yb7sgn2HtrhW_6VC0c3gNeSEqWcQrStUCOJgQQS_cGjvetA2ZiQTBxMFUq625Le4tBrGfxkE5kCmz4LxQPtyjoh4DWxfgxhM8HEYMnM_IZHy_emxlqMC6g7rrsPAg3kBJYIsFnsMxUPt82Xc0wmmChwgRq1je69gRbfpQwEZa4?_nc_sid=49dc0d&_nc_ht=scontent-iad3-1.xx.fbcdn.net&stp=s1024x896_tt6&ccb=19-1&_nc_gid=8AsRV3IJ9esKxObpKLekAA&edm=ALXxkZ8EAAAA&_nc_zt=14&_nc_enc=VBGlJN6zJ9fMqjKfC8nQt_ZGQiuy47OuMiJdPRdHgqUWlJLVXL5CsUsB_TjAWn9TRP27qTzoQjevxY-hrQROOR488CCi6y6FT64&oh=00_AQbjkkr3dkujH_IpfN65ZHdXNNhrmcfgI4dDHxtQfRVTzg&oe=6B59BA95",
         "photo_source": "mapillary",
         "photo_credit_url": "https://www.mapillary.com/app/?pKey=2585664148528878&focus=photo",
         "env": {
@@ -26732,8 +26732,12 @@
       },
       "properties": {
         "boules": "petanque",
+        "check_date:lit": "2026-12-27",
+        "check_date:surface": "2026-12-27",
         "leisure": "pitch",
+        "lit": "no",
         "sport": "boules",
+        "surface": "compacted",
         "osm_id": "way/930756623",
         "nearest_street": "Markt - Place",
         "commune": "Mesen - Messines",
@@ -35971,7 +35975,9 @@
       },
       "properties": {
         "boules": "petanque",
+        "check_date:lit": "2026-12-27",
         "leisure": "pitch",
+        "lit": "no",
         "sport": "boules",
         "surface": "sand",
         "osm_id": "way/1111237690",
@@ -49834,7 +49840,7 @@
         "commune": "Brugge",
         "province": "flandre_occidentale",
         "region": "flandre",
-        "photo_url": "https://scontent-iad6-1.xx.fbcdn.net/m1/v/t6/AQOu5bIe-Eya1HWCnCs9gZfv64cj3Y5_7CZpsrZ5sd4Bnw0KcyzxGFon78-RdF9ZxTwW3httiuS_W9zTXzKU7xI3Gv0PMZjKr29Xokr9pi6igVXzMfpwCUCrF-6tikns1TWd_WN3ekYVbwwLGr3g2GhvHGKk0ON2D1C4JhXuUS4lqn8?_nc_sid=49dc0d&_nc_ht=scontent-iad6-1.xx.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=Wd2LRwdugQ_LU8KwBHyfWw&edm=ALXxkZ8EAAAA&_nc_zt=14&_nc_enc=U2cUG4FTmX7BXzOTYi7D2AgF0mDncbkvR37z7-oEK1gUzS9DeK2cG37DXV2K5zfc6kyQn3_SpKICqQPaCcKZe5pmQY2UuTgd_bE&oh=00_AQapV0yw1R0pdQ1zCDitJNXD5GncKur9E5OfRohJz96BUQ&oe=6B584C39",
+        "photo_url": "https://scontent-iad3-1.xx.fbcdn.net/m1/v/t6/AQOu5bIe-Eya1HWCnCs9gZfv64cj3Y5_7CZpsrZ5sd4Bnw0KcyzxGFon78-RdF9ZxTwW3httiuS_W9zTXzKU7xI3Gv0PMZjKr29Xokr9pi6igVXzMfpwCUCrF-6tikns1TWd_WN3ekYVbwwLGr3g2GhvHGKk0ON2D1C4JhXuUS4lqn8?_nc_sid=49dc0d&_nc_ht=scontent-iad3-1.xx.fbcdn.net&stp=s1024x768_tt6&ccb=19-1&_nc_gid=SdVtqY3__Ox741jlHKVwzg&edm=ALXxkZ8EAAAA&_nc_zt=14&_nc_enc=VBUwspZ79Zuu9kzuHydi7y8zXL3vqk59tYhgHYBCidcOuLb3z2vAZbhJp3Y2kOla6xRqhVwiS2KgugGHH4h_P8wjxBHXgfGH0PI&oh=00_AQbp2KSAv-2YSQVTOdoZ_Ds0oF8Nu7SH5-KRh7lDueL5DA&oe=6B599DB9",
         "photo_source": "mapillary",
         "photo_credit_url": "https://www.mapillary.com/app/?pKey=973848495345842&focus=photo",
         "env": {
@@ -54396,7 +54402,7 @@
         "commune": "Antwerpen",
         "province": "anvers",
         "region": "flandre",
-        "photo_url": "https://scontent-iad6-1.xx.fbcdn.net/m1/v/t6/AQPfI6agvNEEMVKpP3RM558SjkEFr8qPLAFX83Byiw3SePq3c058M97fBB8BBpiRuiQGYx9aPGAwlDCLMH-kNrdWnpxsYkdF7Lv22yJ0fVVMowwxoTS0c1izmxwC_qQvATZVEsQK-Sf_oMR1OI24ZA-52JzH2VaGT8A-gvgPzUlcOis?_nc_sid=49dc0d&_nc_ht=scontent-iad6-1.xx.fbcdn.net&stp=s1024x771_tt6&ccb=19-1&_nc_gid=KVKF6ZV9FsW4dv4iKaHViA&edm=ALXxkZ8EAAAA&_nc_zt=14&_nc_enc=U2gCn45eko0U4qAvnWpAcnhbYWjz4MstM5eirgcVqjorJEDSfb7fxfALQagTdjAcJN-p2UjRer_qZlHl9cNcc1JEafESM3Dv-Y0&oh=00_AQYNX8ph751WVNrDdEqXcHVkUBS7jgdkW9WRT32HoQPzlA&oe=6B584420",
+        "photo_url": "https://scontent-iad3-1.xx.fbcdn.net/m1/v/t6/AQPfI6agvNEEMVKpP3RM558SjkEFr8qPLAFX83Byiw3SePq3c058M97fBB8BBpiRuiQGYx9aPGAwlDCLMH-kNrdWnpxsYkdF7Lv22yJ0fVVMowwxoTS0c1izmxwC_qQvATZVEsQK-Sf_oMR1OI24ZA-52JzH2VaGT8A-gvgPzUlcOis?_nc_sid=49dc0d&_nc_ht=scontent-iad3-1.xx.fbcdn.net&stp=s1024x771_tt6&ccb=19-1&_nc_gid=Bh1BCrO8XB9bN6V6omJMlA&edm=ALXxkZ8EAAAA&_nc_zt=14&_nc_enc=VEcWzT5hzI0To2FDF6Pwo1pTVQUF3EBqrcupjRZPaabQhey0V-SrwCVYGHyKGDwwUEFqpBvOZ_bGiMnF-grfPZkrJ-_QNCXnfqQ&oh=00_AQbYg1hJN5sqwBxmCGU9TxJT90O5JSsy4xiRHpXk7EJsHQ&oe=6B59CDE0",
         "photo_source": "mapillary",
         "photo_credit_url": "https://www.mapillary.com/app/?pKey=1257601666575631&focus=photo",
         "env": {
@@ -56455,7 +56461,7 @@
         "commune": "Nieuwpoort",
         "province": "flandre_occidentale",
         "region": "flandre",
-        "photo_url": "https://scontent-iad6-1.xx.fbcdn.net/m1/v/t6/AQMOt-M_fs3kMGJ_cV0h0_kKwpcgrAm0Yu0v3qEl6fnjae5RZ4Y3EdlkIwQJBnVjoIzSVVB-ttm9P4a9WVmTY8Ss8YtnJdt8RO3u2NHAyxpk3Ysqsqm9z1NU3bl9_UAyme7RmjTao85pmNXfE7Rgxnfo18XkakJ7GYbqHitmw7V5FA?_nc_sid=49dc0d&_nc_ht=scontent-iad6-1.xx.fbcdn.net&stp=s1024x896_tt6&ccb=19-1&_nc_gid=c4VIerIiOJD_39Qq_7WV9g&edm=ALXxkZ8EAAAA&_nc_zt=14&_nc_enc=U1QzrDr6ejijb_A00SwJxrJ16kzprPe5WHeEQ3UUivcG2B88ItJ9gUwL1ZYMjeMxrj9OGI830nUuD6MZrxN1Zz4TErWTFbbhWcM&oh=00_AQZ3RTgq3Kb56ZF14F6rWDnR8awyoUABG3khGutK4nny7A&oe=6B583F61",
+        "photo_url": "https://scontent-iad3-1.xx.fbcdn.net/m1/v/t6/AQMOt-M_fs3kMGJ_cV0h0_kKwpcgrAm0Yu0v3qEl6fnjae5RZ4Y3EdlkIwQJBnVjoIzSVVB-ttm9P4a9WVmTY8Ss8YtnJdt8RO3u2NHAyxpk3Ysqsqm9z1NU3bl9_UAyme7RmjTao85pmNXfE7Rgxnfo18XkakJ7GYbqHitmw7V5FA?_nc_sid=49dc0d&_nc_ht=scontent-iad3-1.xx.fbcdn.net&stp=s1024x896_tt6&ccb=19-1&_nc_gid=WhNPxhMuRz7fSwAU0vbr_w&edm=ALXxkZ8EAAAA&_nc_zt=14&_nc_enc=VFfrqU5VfKg2ZnNiyQjYUt4oXLi4EUss_tXKtzw_U_UWQiqpXIZMm6ngu0rvowaRRsTpq_qO6nzO0Xl3XlkQ08k9X8odHvcU80g&oh=00_AQZnjB1xh_IZ0HljOxj5vb9coTvB3zWd_P7ccAmQBQw5AQ&oe=6B59C921",
         "photo_source": "mapillary",
         "photo_credit_url": "https://www.mapillary.com/app/?pKey=1545369280832050&focus=photo",
         "env": {
@@ -56607,7 +56613,7 @@
         "commune": "Nieuwpoort",
         "province": "flandre_occidentale",
         "region": "flandre",
-        "photo_url": "https://scontent-iad6-1.xx.fbcdn.net/m1/v/t6/AQPfOMAvtcfdVkelBlQG8MmhkCTBsFsDU8vyOJNR5iy2fAjiZRiqLE3RJgJ1IyQmXPsdgj6sU9hDNMYwUtg7zuJ5t5acOGHbCdXZ2gOTsuvJldom2B7Q_WddocWOD0xj_igU-iVI1uDHQeuUk55oluPKEkPr1_q3-XDBUUGKvwCTcmk?_nc_sid=49dc0d&_nc_ht=scontent-iad6-1.xx.fbcdn.net&stp=s1024x896_tt6&ccb=19-1&_nc_gid=dNdPMILi9gTAe6w6WkHvMg&edm=ALXxkZ8EAAAA&_nc_zt=14&_nc_enc=U8NF1gkiYrihzMzE36QxrGeOQI7coqlIlUkKBdM4s2QFplzPioLRwUnu-UeW0VpBvLU7m--xe9hBcAa2O3YLFbqFgRBMtj7sRv4&oh=00_AQaUKndUj7xQoXjf81OWb0SzESV4bkR677dnkWACcOEtJQ&oe=6B584165",
+        "photo_url": "https://scontent-iad3-1.xx.fbcdn.net/m1/v/t6/AQPfOMAvtcfdVkelBlQG8MmhkCTBsFsDU8vyOJNR5iy2fAjiZRiqLE3RJgJ1IyQmXPsdgj6sU9hDNMYwUtg7zuJ5t5acOGHbCdXZ2gOTsuvJldom2B7Q_WddocWOD0xj_igU-iVI1uDHQeuUk55oluPKEkPr1_q3-XDBUUGKvwCTcmk?_nc_sid=49dc0d&_nc_ht=scontent-iad3-1.xx.fbcdn.net&stp=s1024x896_tt6&ccb=19-1&_nc_gid=Tk-SlzS8o0NYrq862UfjgA&edm=ALXxkZ8EAAAA&_nc_zt=14&_nc_enc=VJx31v91bn8pJ3L6aMeinyyv441-FX9WBwU7tj4TcTNbXSUfoU519kzn9n-EQvwNSyMLT9EFR9ewMWzXWkiybTwJMOtUfF9gDHU&oh=00_AQanemMbJnvXML_Xq1Rb6akd10ZmSWIP_7Me1F-nZd1jqg&oe=6B59CB25",
         "photo_source": "mapillary",
         "photo_credit_url": "https://www.mapillary.com/app/?pKey=1845376466819094&focus=photo",
         "env": {
@@ -56649,7 +56655,7 @@
         "commune": "Knokke-Heist",
         "province": "flandre_occidentale",
         "region": "flandre",
-        "photo_url": "https://scontent-iad6-1.xx.fbcdn.net/m1/v/t6/AQOMIrOhJmwR3NQ111tyTgDNNwT-xcI3tMvwRysfwbnkRVigPysgVDgzRm5f1CyVI__7XMnNN_DK4ycpGRvDKuUJKRWPFayH7v41n5OA4EmSOMFz8jPHqzw9BKZtbJkI9Zj8Ma3RX6gJDEH5HsV0LRjhUgEAutkZbhcxECFHFGpal40?_nc_sid=49dc0d&_nc_ht=scontent-iad6-1.xx.fbcdn.net&stp=s1024x896_tt6&ccb=19-1&_nc_gid=at_kQq1WamI9pchnHk-TLw&edm=ALXxkZ8EAAAA&_nc_zt=14&_nc_enc=UzJnhPFIQB5JwhwNm-IgcgYG2o121fHQncxAlmK3FWqr7K0A-ePt5mh1vqpmxIk-x2TyZLeUX8Bo8Kag26cid3N0R_KRv0hldpQ&oh=00_AQZhRBlwNxwFoiBz_GWcqNHkMBju1RFVF3ie6bgO5Wqpng&oe=6B587049",
+        "photo_url": "https://scontent-iad3-1.xx.fbcdn.net/m1/v/t6/AQOMIrOhJmwR3NQ111tyTgDNNwT-xcI3tMvwRysfwbnkRVigPysgVDgzRm5f1CyVI__7XMnNN_DK4ycpGRvDKuUJKRWPFayH7v41n5OA4EmSOMFz8jPHqzw9BKZtbJkI9Zj8Ma3RX6gJDEH5HsV0LRjhUgEAutkZbhcxECFHFGpal40?_nc_sid=49dc0d&_nc_ht=scontent-iad3-1.xx.fbcdn.net&stp=s1024x896_tt6&ccb=19-1&_nc_gid=q0HCaDSIyfxQIQ8cuw0CIg&edm=ALXxkZ8EAAAA&_nc_zt=14&_nc_enc=VAa7gBOeLW6P9GIpRWlbxSdieIAJhym-OQvjoTCjY67BEs0e7ahiqR_dfZ-ceuV1iKq_2F1qUJDtQmS_nc3rDDYAhKujVK4fb9Q&oh=00_AQbloaUn8aSXnbypYIFJxdKUWwvB75tPVd3WHcJIGa-hgw&oe=6B59C1C9",
         "photo_source": "mapillary",
         "photo_credit_url": "https://www.mapillary.com/app/?pKey=1967944690557231&focus=photo",
         "env": {
@@ -62303,6 +62309,38 @@
           "jeux": 42,
           "parking": 34,
           "arret": 305
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.3691686,
+          50.6747691
+        ]
+      },
+      "properties": {
+        "leisure": "pitch",
+        "sport": "boules",
+        "surface": "fine_gravel",
+        "osm_id": "way/1598092399",
+        "nearest_street": "Sentier du Paradis",
+        "commune": "Braine-l'Alleud",
+        "province": "brabant_wallon",
+        "region": "wallonie",
+        "env": {
+          "calcule_le": "2026-12-28",
+          "parking": 181,
+          "arret": 413,
+          "eau": {
+            "lac": 93,
+            "ruisseau": 66
+          },
+          "nature": {
+            "parc": 15.4
+          }
         }
       }
     }
