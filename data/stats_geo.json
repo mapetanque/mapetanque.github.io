@@ -242,15 +242,15 @@
     "communes": {}
   },
   "flandre": {
-    "total": 1241,
+    "total": 1242,
     "provinces": {
       "brabant_flamand": {
-        "total": 222,
+        "total": 223,
         "communes": {
           "Tienen": 3,
           "Sint-Genesius-Rode - Rhode-Saint-Genèse": 5,
           "Landen": 5,
-          "Sint-Pieters-Leeuw": 3,
+          "Sint-Pieters-Leeuw": 4,
           "Opwijk": 2,
           "Leuven": 29,
           "Asse": 4,
